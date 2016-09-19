@@ -38,4 +38,10 @@ If a body is to be written, it should:
 * include reason for change and difference in the previous behavior
 
 **Message Footer**
-This should be used for referencing the issues using the following keywords: 
+This should be used for referencing the issues using the following keywords: _Start_, _Delivers_, _Fixes_ and _Finishes_. It should be written as:
+
+`Start #345`
+
+or in a case of multiple issues:
+
+`Finishes #5438233, #5891837, #4988398`
